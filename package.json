@@ -1,0 +1,29 @@
+{
+  "name": "filebridge",
+  "version": "0.1.0",
+  "description": "Temporary read-only, token-protected file bridge for one explicit root.",
+  "type": "module",
+  "bin": {
+    "filebridge": "./bin/filebridge.mjs"
+  },
+  "files": [
+    "bin/",
+    "docs/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/filebridge.mjs"
+  },
+  "keywords": [
+    "ai-agent",
+    "remote-development",
+    "file-transfer",
+    "read-only"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
